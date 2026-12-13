@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this book using the information below."
+title: "Systems Thinking Essentials for Forward Deployed Engineers"
+authors:
+  - family-names: Malik
+    given-names: Sanjoy Kumar
+url: "https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes"
+preferred-citation:
+  type: book
+  title: "Systems Thinking Essentials for Forward Deployed Engineers"
+  authors:
+    - family-names: Malik
+      given-names: Sanjoy Kumar
+  year: 2026
+  url: "https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes"

@@ -1,0 +1,10 @@
+flowchart TD
+X["Carrier"]
+subgraph O["Observe with permission"]
+subgraph I["Change under pilot approval"]
+A["Status label"] --> B["Handoff card"]
+end
+B --> C["Specialist queue"]
+C --> D["Repeat report"]
+end
+X --> A

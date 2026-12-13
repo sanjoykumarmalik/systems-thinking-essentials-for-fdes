@@ -1,0 +1,5 @@
+flowchart TD
+A["Backlog"] -->|"+"| B["Quick closures per hour"]
+B -->|"-"| A
+B -->|"+ delayed"| C["Repeat arrivals per hour"]
+C -->|"+"| A

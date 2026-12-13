@@ -1,0 +1,9 @@
+flowchart TD
+A["Source events"] --> B["Merged receipt"]
+B --> C["Article selection"]
+C --> D["Digital reply"]
+D --> E["Closed session"]
+D --> F["Desk transfer"]
+E -.-> G["Later voice case"]
+F --> H["Specialist"]
+G --> H

@@ -1,0 +1,5 @@
+group,n,success,repeat,other,spend,p90_minutes
+H0,1000,800,150,50,8000,
+H1,1000,720,220,60,8100,
+Control,500,360,110,30,4050,18
+Changed,500,400,75,25,4200,22

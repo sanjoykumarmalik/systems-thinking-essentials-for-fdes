@@ -1,0 +1,9 @@
+flowchart TD
+A["Limited exposure"] --> B["Live checks"]
+B -->|"Breach"| C["Pause and reconcile"]
+B -->|"Within limits"| D["Mature outcomes"]
+D -->|"Burden shifts"| E["Revise design"]
+C --> E
+E --> F["Owner review"]
+F -->|"Approved"| A
+D -->|"Benefit sustained"| G["Scale review"]

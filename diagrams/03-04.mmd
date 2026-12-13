@@ -1,0 +1,10 @@
+flowchart TD
+A["Carrier scan"] --> C["Event mapper"]
+B["Warehouse scan"] --> C
+C --> D["CRM snapshot"]
+D --> E["Assistant"]
+F["Policy index"] --> E
+G["Access decision"] --> E
+E --> H["Adviser"]
+H -.-> I["Shift list"]
+H --> J["Specialist queue"]
