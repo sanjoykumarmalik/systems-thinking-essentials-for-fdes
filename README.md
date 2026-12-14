@@ -8,6 +8,12 @@ Author: **Sanjoy Kumar Malik**
 
 **[Start reading](book/preface.md)** · [Complete Markdown](book/manuscript.md) · [Field toolkit](field-toolkit/README.md) · [Case files](worked-examples/customer-service-automation/README.md)
 
+---
+
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank"><img src="https://raw.githubusercontent.com/sanjoykumarmalik/the-boardroom-ai-handbook/main/book/images/subscribe-to-substack.png" width="418" alt="Agentic AI Engineering"/></a></p>
+
+---
+
 ## Why this book matters
 
 A service team cuts handling time by a quarter. More customers call back. Should the next region get the same automation? Follow a return from its first scan through a disputed answer, a busy specialist desk and a decision about expansion.
