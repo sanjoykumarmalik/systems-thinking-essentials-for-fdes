@@ -32,10 +32,6 @@ You will learn to define an outcome across teams, trace missing evidence, test r
 
 Repository · [https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes](https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes)
 
-## Disclaimer
-
-This book and its diagrams, worksheets, scripts, data and worked examples are provided “as is” for education and information, without warranty. All customer scenarios and numerical results are illustrative. The author accepts no liability for losses, service interruptions, charges, data exposure, incorrect AI outputs or unintended actions arising from use of these materials. Use only authorized environments and data. You are responsible for independent review, testing, approvals, security, applicable obligations, operating costs and recovery. Assess each intervention in its actual customer context before production use.
-
 ## Table of contents
 
 - [Preface](book/preface.md)
@@ -90,6 +86,28 @@ This book and its diagrams, worksheets, scripts, data and worked examples are pr
 | 1 | [Systems Thinking Checklist](field-toolkit/systems-thinking-checklist.md) | [Completed](worked-examples/customer-service-automation/systems-thinking-checklist.md) |
 
 [Figure sources](diagrams/README.md) · [Contributor guidance](CONTRIBUTING.md)
+
+## Disclaimer
+
+All materials in this repository, including conceptual frameworks, diagrams, causal loop models, worksheets, assessment tools, scripts, datasets, simulations, and worked examples, are provided “as is,” without warranty of any kind, express or implied, for educational and informational purposes only.
+
+This book has been developed using generative AI under human direction. The materials may contain inaccuracies, omissions, outdated information, or AI-generated errors. No guarantee is made regarding their accuracy, completeness, reliability, suitability, or fitness for any particular purpose.
+
+All customer scenarios, assumptions, calculations, numerical results, and worked examples are illustrative. They should not be interpreted as verified customer engagements, universal benchmarks, or guaranteed outcomes.
+
+Systems thinking models, causal relationships, feedback loops, and analytical frameworks represent simplified interpretations of complex systems. They may not capture every dependency, constraint, stakeholder perspective, organizational dynamic, or unintended consequence. Identified causal relationships and leverage points should be treated as hypotheses requiring independent investigation and validation.
+
+The effectiveness of any proposed intervention depends on the specific customer environment, business objectives, organizational structure, technology landscape, operational constraints, and stakeholder behavior. An intervention that produces desirable outcomes in one environment may produce different or unintended outcomes in another.
+
+You are responsible for independently evaluating all recommendations, validating assumptions, engaging relevant stakeholders, obtaining necessary approvals, assessing potential downstream effects, and establishing appropriate monitoring, mitigation, and recovery mechanisms before implementing any intervention.
+
+You should use these materials only in environments you own or are authorized to use and with data you are permitted to access and process. You are responsible for protecting confidential and sensitive information, managing associated costs, and ensuring compliance with applicable laws, regulatory requirements, contractual obligations, and organizational policies.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for any damages, financial losses, incorrect diagnoses, ineffective interventions, unintended consequences, service disruptions, operational costs, data loss, privacy breaches, security incidents, incorrect AI-generated outputs, or other consequences arising from the use of or reliance on these materials.
+
+The materials do not constitute legal, financial, medical, regulatory, or compliance advice. Consult qualified professionals and responsible organizational stakeholders wherever appropriate.
+
+Use these materials at your own risk and exercise independent professional judgment.
 
 ## Open Knowledge Initiative
 
