@@ -93,7 +93,9 @@ This book and its diagrams, worksheets, scripts, data and worked examples are pr
 
 ## Open Knowledge Initiative
 
-*Systems Thinking Essentials for Forward Deployed Engineers* is an open knowledge initiative. Its goal is to help engineers see the whole system, not just the part they were deployed to fix.
+*Systems Thinking Essentials for Forward Deployed Engineers* is an open knowledge initiative designed to help engineers understand the whole system, recognize interdependencies, anticipate unintended consequences, and make better engineering decisions in complex enterprise environments.
+
+This book is freely accessible to the engineering community. Readers are encouraged to explore the material, apply the concepts, share the repository, and contribute to its continuous improvement. Attribution to the original repository is appreciated.
 
 ### Open Access
 
@@ -106,9 +108,9 @@ This book is free for everyone.
 
 ### Content Development Philosophy
 
-The book follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+This book follows a human-directed, AI-generated approach to knowledge development. It draws on enterprise architecture principles, technology leadership perspectives, structured research, and scenario-based learning.
 
-Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the curriculum design, the learning objectives, the critical evaluation of ideas, and whether they hold up in an enterprise setting.
+Generative AI plays a significant role in knowledge synthesis, concept exploration, content generation, and editorial refinement. Human direction guides the book's vision, scope, structure, learning objectives, and practical relevance to enterprise environments.
 
 The initiative is curated and maintained by **Sanjoy Kumar Malik**.
 
@@ -130,9 +132,3 @@ Malik, Sanjoy Kumar (2026). *Systems Thinking Essentials for Forward Deployed En
 - 🛠️ [Issues](https://github.com/sanjoykumarmalik/systems-thinking-essentials-for-fdes/issues) — Report a technical error, unclear diagram, broken link or improvement to a worksheet.
 
 If this book helps you on a customer assignment, **please ⭐ star this repository** so other engineers and architects can discover it. Your feedback will help make the guide more useful to the Forward Deployed Engineering community.
-
-## Copyright
-
-Copyright © 2026 Sanjoy Kumar Malik. All rights reserved.
-
-You may read the book, complete the worksheets and run the examples for personal learning. Republishing or redistributing these materials requires the author’s written permission. No open-source or open-content license has been selected.
